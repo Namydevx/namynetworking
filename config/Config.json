@@ -4,7 +4,7 @@
   "ReleaseNotes1": "",
   "Servers": [
     {
-      "Name": "NamyNetwork2",
+      "Name": "NamyNetwork3",
       "FLAG": "wlt",
       "ServerIP": "ssh-sg1.sshkit.org",
       "ProxyIP": "",
@@ -23,7 +23,7 @@
     {
       "Name": "NamyNetwork",
       "FLAG": "wlt",
-      "ServerIP": "namynet.me",
+      "ServerIP": "namynet.my.id",
       "ProxyIP": "",
       "ServerPort": "80",
       "SSLPort": "443",
