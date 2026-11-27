@@ -4,7 +4,7 @@
   "ReleaseNotes1": "",
   "Servers": [
     {
-      "Name": "NamyNetwork3",
+      "Name": "NamyNetwork4",
       "FLAG": "wlt",
       "ServerIP": "ssh-sg1.sshkit.org",
       "ProxyIP": "",
@@ -28,7 +28,7 @@
       "ServerPort": "80",
       "SSLPort": "443",
       "ProxyPort": "",
-      "ServerUser": "Ahmad",
+      "ServerUser": "Namydev",
       "ServerPass": "123",
       "sInfo": "NamyNetwork",
       "Slowchave": "",
